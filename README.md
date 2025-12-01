@@ -12,7 +12,7 @@
 ⚫︎ チーズアカデミーの紹介サイト
 
 ③アプリのデプロイURL
-⚫︎ https://keishiu123-spec.github.io/kadai03_memo/
+⚫︎ http://127.0.0.1:5501/html_name_00/index.html
 
 ④アプリのログイン用IDまたはPassword（ある場合）
 ⚫︎ なし
